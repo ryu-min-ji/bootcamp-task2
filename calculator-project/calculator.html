@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>류민지 인턴의 깔끔한 계산기</title>
+    <!-- 외부 CSS 파일 연결 (관심사 분리!) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 계산기 전체를 감싸는 가장 큰 덩어리 -->
+    <div class="calculator">
+        
+        <!-- 1. 상단 결과창 영역 -->
+        <div class="calculator-display">
+            <div class="expression">123 + 456</div>
+            <div class="result">579</div>
+        </div>
+        
+        <!-- 2. 하단 버튼 그룹 영역 -->
+        <div class="calculator-keypad">
+            <!-- 첫 번째 줄 -->
+            <button class="btn btn-util">C</button>
+            <button class="btn btn-util">+/-</button>
+            <button class="btn btn-util">%</button>
+            <button class="btn btn-operator">/</button>
+            
+            <!-- 두 번째 줄 -->
+            <button class="btn btn-number">7</button>
+            <button class="btn btn-number">8</button>
+            <button class="btn btn-number">9</button>
+            <button class="btn btn-operator">*</button>
+            
+            <!-- 세 번째 줄 -->
+            <button class="btn btn-number">4</button>
+            <button class="btn btn-number">5</button>
+            <button class="btn btn-number">6</button>
+            <button class="btn btn-operator">-</button>
+            
+            <!-- 네 번째 줄 -->
+            <button class="btn btn-number">1</button>
+            <button class="btn btn-number">2</button>
+            <button class="btn btn-number">3</button>
+            <button class="btn btn-operator">+</button>
+            
+            <!-- 다섯 번째 줄 -->
+            <button class="btn btn-number btn-zero">0</button>
+            <button class="btn btn-number">.</button>
+            <button class="btn btn-operator">=</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
